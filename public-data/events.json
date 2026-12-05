@@ -1,16 +1,6 @@
 [
   {
     "id": 1,
-    "iso": "2026-11-20",
-    "date": "Nov 20",
-    "time": "5:00 PM",
-    "title": "Fitness Friday  (COPY)",
-    "place": "wellness weight room, Lincoln University",
-    "host": "Lion Heart Fitness Club",
-    "url": "https://lionsconnect.lincoln.edu/rsvp?id=380415"
-  },
-  {
-    "id": 2,
     "iso": "2026-12-03",
     "date": "Dec 3",
     "time": "12:30 PM",
@@ -20,7 +10,7 @@
     "url": "https://lionsconnect.lincoln.edu/rsvp?id=380626"
   },
   {
-    "id": 3,
+    "id": 2,
     "iso": "2026-12-04",
     "date": "Dec 4",
     "time": "2:00 PM",
@@ -30,7 +20,7 @@
     "url": "https://lionsconnect.lincoln.edu/rsvp?id=380617"
   },
   {
-    "id": 4,
+    "id": 3,
     "iso": "2026-12-07",
     "date": "Dec 7",
     "time": "9:00 AM",
@@ -38,6 +28,16 @@
     "place": "206 Wright Hall, Lincoln University",
     "host": "Division of Student Success",
     "url": "https://lionsconnect.lincoln.edu/rsvp?id=380665"
+  },
+  {
+    "id": 4,
+    "iso": "2026-12-08",
+    "date": "Dec 8",
+    "time": "9:00 AM",
+    "title": "Exam Week Destination",
+    "place": "See Lions Connect",
+    "host": "Langston Hughes Memorial Library",
+    "url": "https://lionsconnect.lincoln.edu/rsvp?id=380708"
   },
   {
     "id": 5,
