@@ -808,5 +808,25 @@
     "place": "LLC 2nd Floor, Room 205",
     "host": "Counseling Services",
     "url": "https://lionsconnect.lincoln.edu/rsvp?id=380573"
+  },
+  {
+    "id": 82,
+    "iso": "2027-04-13",
+    "date": "Apr 13",
+    "time": "12:00 PM",
+    "title": "Drug/Alcohol",
+    "place": "See Lions Connect",
+    "host": "Counseling Services",
+    "url": "https://lionsconnect.lincoln.edu/rsvp?id=379346"
+  },
+  {
+    "id": 83,
+    "iso": "2027-04-13",
+    "date": "Apr 13",
+    "time": "6:00 PM",
+    "title": "LU Connection Group",
+    "place": "See Lions Connect",
+    "host": "Counseling Services",
+    "url": "https://lionsconnect.lincoln.edu/rsvp?id=379322"
   }
 ]
