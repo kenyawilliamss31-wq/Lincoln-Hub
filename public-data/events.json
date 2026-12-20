@@ -828,5 +828,25 @@
     "place": "LLC Room 208, Lincoln University",
     "host": "Counseling Services",
     "url": "https://lionsconnect.lincoln.edu/rsvp?id=380559"
+  },
+  {
+    "id": 84,
+    "iso": "2027-04-19",
+    "date": "Apr 19",
+    "time": "5:00 PM",
+    "title": "Rustin's Chat",
+    "place": "See Lions Connect",
+    "host": "Counseling Services",
+    "url": "https://lionsconnect.lincoln.edu/rsvp?id=379509"
+  },
+  {
+    "id": 85,
+    "iso": "2027-04-19",
+    "date": "Apr 19",
+    "time": "6:00 PM",
+    "title": "Brother Circle",
+    "place": "LLC 2nd Floor, Room 205",
+    "host": "Counseling Services",
+    "url": "https://lionsconnect.lincoln.edu/rsvp?id=380574"
   }
 ]
