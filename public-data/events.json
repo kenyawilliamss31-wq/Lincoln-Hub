@@ -848,5 +848,25 @@
     "place": "See Lions Connect",
     "host": "Counseling Services",
     "url": "https://lionsconnect.lincoln.edu/rsvp?id=379347"
+  },
+  {
+    "id": 86,
+    "iso": "2027-04-20",
+    "date": "Apr 20",
+    "time": "6:00 PM",
+    "title": "LU Connection Group",
+    "place": "See Lions Connect",
+    "host": "Counseling Services",
+    "url": "https://lionsconnect.lincoln.edu/rsvp?id=379323"
+  },
+  {
+    "id": 87,
+    "iso": "2027-04-20",
+    "date": "Apr 20",
+    "time": "7:00 PM",
+    "title": "Candlelight Vigil",
+    "place": "See Lions Connect",
+    "host": "Counseling Services",
+    "url": "https://lionsconnect.lincoln.edu/rsvp?id=379437"
   }
 ]
