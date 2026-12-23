@@ -868,5 +868,15 @@
     "place": "LLC Room 208, Lincoln University",
     "host": "Counseling Services",
     "url": "https://lionsconnect.lincoln.edu/rsvp?id=380560"
+  },
+  {
+    "id": 88,
+    "iso": "2027-04-22",
+    "date": "Apr 22",
+    "time": "1:00 PM",
+    "title": "Denim Day",
+    "place": "See Lions Connect",
+    "host": "Counseling Services",
+    "url": "https://lionsconnect.lincoln.edu/rsvp?id=379511"
   }
 ]
